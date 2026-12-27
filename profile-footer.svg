@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Thank you for visiting">
+<defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7EBDD"/><stop offset=".5" stop-color="#E8C8B2"/><stop offset="1" stop-color="#F7EBDD"/></linearGradient></defs>
+<rect width="1200" height="120" rx="20" fill="url(#f)"/>
+<path d="M0 78 C180 20 310 120 490 67 S800 22 970 70 S1100 95 1200 45" fill="none" stroke="#C77A5C" stroke-width="2" opacity=".55"/>
+<text x="600" y="65" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#714638">Curiosity → Experiments → Useful systems</text>
+</svg>
