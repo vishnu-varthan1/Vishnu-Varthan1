@@ -22,7 +22,7 @@ Chennai, India · BCA Student · University of Madras · Expected 2027
 
 ## 👨‍💻 About Me
 
-I'm a BCA student at DRBCCC Hindu College, University of Madras, interested in building real-world AI products and intelligent systems.
+
 
 - 🎓 BCA | CGPA: 8.2/10 | Expected 2027
 - 🤖 Exploring AI Agents, LLMs, RAG and Machine Learning.
